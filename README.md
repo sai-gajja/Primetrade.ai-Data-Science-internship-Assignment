@@ -19,22 +19,6 @@ Columns: Account, Symbol, Execution Price, Size, Side, Timestamp, Start Position
 
 Download: Historical Data
 
-🛠️ Technical Requirements
-bash
-pip install pandas numpy matplotlib seaborn scikit-learn lightgbm statsmodels scipy
-📁 Project Structure
-text
-├── historical_data.csv          # Trader performance data
-├── fear_greed_index.csv         # Market sentiment data
-├── assignment_outputs/          # Generated outputs folder
-│   ├── daily_aggregates.csv     # Daily aggregated metrics
-│   ├── visualizations/          # Analysis charts and plots
-│   ├── statistical_results/     # Test results and metrics
-│   └── model_outputs/           # Predictive model results
-└── analysis_pipeline.py         # Main analysis script
-🔧 Analysis Pipeline
-The code performs the following comprehensive analysis:
-
 1. Data Loading & Preprocessing
 Loads and cleans both datasets
 
